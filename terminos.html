@@ -50,7 +50,7 @@
   <section>
     <h2>3. Política de tratamiento de datos personales</h2>
     <p>Esta política cumple la Ley 1581 de 2012 y el Decreto 1377 de 2013 (compilado en el Decreto 1074 de 2015).</p>
-    <p><b>Responsable:</b> Kiliam, creador de Kindel Labs, responsable de Ojo al Folio. <b>Contacto:</b> <span id="contacto">responde al correo con el que te llegó tu informe</span>.</p>
+    <p><b>Responsable:</b> Kiliam, creador de Kindel Labs, responsable de Ojo al Folio. <b>Contacto:</b> <span id="contacto">responde al correo con el que te llegó tu resultado</span>.</p>
     <p><b>Qué datos tratamos y para qué:</b></p>
     <ul>
       <li><b>Tu correo electrónico:</b> para enviarte el informe y responder si nos escribes.</li>
@@ -82,19 +82,5 @@
 
   <p><a class="btn lima" href="./#empezar">Revisar mi certificado</a></p>
 </main>
-<script src="js/config.js?v=2"></script>
-<script>
-  (function () {
-    var u = (window.OAF || {}).API_URL;
-    if (!u) return;
-    fetch(u + '?accion=info').then(function (r) { return r.json(); }).then(function (d) {
-      if (d && d.contacto) {
-        var a = document.createElement('a');
-        a.href = 'mailto:' + d.contacto; a.textContent = d.contacto;
-        var c = document.getElementById('contacto'); c.textContent = ''; c.appendChild(a);
-      }
-    }).catch(function () {});
-  })();
-</script>
 </body>
 </html>
