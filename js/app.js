@@ -408,7 +408,12 @@ async function pagar() {
       currency: 'COP', amountInCents: f.centavos, reference: f.ref, publicKey: f.pub,
       signature: { integrity: f.firma }, redirectUrl: vuelta, customerData: { email: S.correo },
     });
-    checkout.open((resultado) => pagoTerminado(resultado && resultado.transaction));
+    // La ventana de Wompi necesita que la página pueda desplazarse (en pantallas bajas no se ve el botón de pagar).
+    document.body.style.overflow = '';
+    checkout.open((resultado) => {
+      if (!$('#flujo').hidden) document.body.style.overflow = 'hidden';
+      pagoTerminado(resultado && resultado.transaction);
+    });
   } catch (e) {
     S.error = e.message === 'wompi' ? 'No cargó la pasarela de pago. Revisa tu conexión e intenta otra vez.' : e.message;
     vista();
