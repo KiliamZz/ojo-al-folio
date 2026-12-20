@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Términos y tratamiento de datos · Ojo al Folio</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/app.css?v=1">
+<style>
+  .doc { max-width: 46rem; gap: 26px; }
+  .doc h1 { color: var(--tinta); font-size: clamp(2rem, 6vw, 2.75rem); }
+  .doc h2 { font-size: 1.375rem; margin-bottom: 8px; }
+  .doc section { display: flex; flex-direction: column; gap: 10px; }
+  .doc p, .doc li { color: #3C3A4F; }
+  .doc ul { list-style: disc; padding-left: 22px; display: flex; flex-direction: column; gap: 6px; }
+  .doc .fecha { color: var(--suave); }
+</style>
+</head>
+<body>
+<header class="barra">
+  <a class="marca" href="./"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="14" fill="#17133A"/><path d="M7 24c4.6-7.4 10.3-11 17-11s12.4 3.6 17 11c-4.6 7.4-10.3 11-17 11S11.6 31.4 7 24z" fill="#D7FF5C"/><circle cx="24" cy="24" r="7.2" fill="#17133A"/></svg><span>Ojo al Folio</span></a>
+  <a class="btn lima chico" href="./#empezar">Revisar certificado</a>
+</header>
+<main class="doc">
+  <h1>Términos y tratamiento de datos</h1>
+  <p class="fecha">Vigentes desde el 20 de diciembre de 2026.</p>
+
+  <section>
+    <h2>1. Qué es Ojo al Folio</h2>
+    <p>Ojo al Folio lee el certificado de tradición y libertad que tú subes y te entrega un informe en palabras sencillas: quién figura como dueño, qué hipotecas, embargos, demandas o limitaciones aparecen, cuáles siguen vigentes y qué preguntar antes de comprar.</p>
+    <p>El análisis lo hace inteligencia artificial (OpenAI) siguiendo instrucciones detalladas de derecho registral colombiano. Le pedimos que solo diga lo que está escrito en el certificado y que señale la anotación de cada hallazgo, pero <b>puede equivocarse</b>, sobre todo con fotos borrosas, cortadas o incompletas.</p>
+    <p><b>El informe es informativo. No es asesoría jurídica ni reemplaza el estudio de títulos de un abogado.</b> Antes de pagar arras, firmar una promesa o escriturar, verifica con un abogado, en especial si el semáforo sale amarillo o rojo. El certificado tampoco muestra todo: no dice si hay deudas de predial, valorización o administración, el estado físico del inmueble ni quién lo ocupa.</p>
+    <p>Ojo al Folio es un servicio independiente, sin relación con la Superintendencia de Notariado y Registro ni con ninguna oficina de registro.</p>
+  </section>
+
+  <section>
+    <h2>2. Precio, pago y garantía</h2>
+    <ul>
+      <li>Cada revisión cuesta <b>$29.900</b> (pesos colombianos) por un certificado. Es un pago único, sin suscripción.</li>
+      <li>El pago lo procesa Wompi (Bancolombia). Nosotros no vemos ni guardamos los datos de tu tarjeta o cuenta.</li>
+      <li>Cada pago incluye un informe. Si el informe dice que faltaron páginas o que el archivo no era un certificado, puedes subirlo una vez más sin pagar de nuevo.</li>
+      <li>Si hay una falla técnica, puedes reintentar con el mismo pago sin costo.</li>
+      <li>Si pagaste y no recibiste tu informe, escríbenos con el código de tu pago y te devolvemos el dinero.</li>
+      <li>El servicio empieza a prestarse apenas se confirma el pago, a petición tuya.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. Política de tratamiento de datos personales</h2>
+    <p>Esta política cumple la Ley 1581 de 2012 y el Decreto 1377 de 2013 (compilado en el Decreto 1074 de 2015).</p>
+    <p><b>Responsable:</b> Kiliam, creador de Kindel Labs, responsable de Ojo al Folio. <b>Contacto:</b> <span id="contacto">responde al correo con el que te llegó tu informe</span>.</p>
+    <p><b>Qué datos tratamos y para qué:</b></p>
+    <ul>
+      <li><b>Tu correo electrónico:</b> para enviarte el informe y responder si nos escribes.</li>
+      <li><b>El certificado que subes:</b> para hacer tu informe. Contiene datos de otras personas (nombres y documentos de dueños anteriores y actuales) que provienen del registro público de la propiedad; los tratamos solo para explicarte la situación jurídica del inmueble.</li>
+      <li><b>El código de tu pago en Wompi:</b> para confirmar que el pago fue aprobado y que se use una sola vez.</li>
+      <li><b>Datos de navegación:</b> usamos el píxel de Meta para medir la publicidad (visitas, inicio de pago y compra). No le enviamos tu certificado ni tu correo. Meta puede relacionar esa visita con tu cuenta de Facebook o Instagram según su propia política.</li>
+    </ul>
+    <p><b>Lo que NO guardamos:</b> no tenemos base de datos de clientes. El certificado viaja a nuestro sistema solo para analizarlo y no se guarda. Mientras se hace el análisis se conservan tu correo y el código del pago (máximo unas horas) y luego se borran. El informe se muestra en tu pantalla y se envía a tu correo; no queda copia en nuestro sistema y la copia del correo enviado se manda a la papelera. Solo conservamos el código de la transacción, para evitar que un mismo pago se use muchas veces.</p>
+    <p><b>Con quién se comparten (encargados):</b></p>
+    <ul>
+      <li><b>OpenAI</b> (Estados Unidos): recibe las páginas del certificado para hacer el análisis. Según su política para la API, no usa estos datos para entrenar sus modelos y puede conservarlos un tiempo limitado por seguridad. Al aceptar, autorizas esta transferencia internacional.</li>
+      <li><b>Google</b> (Estados Unidos): nuestro sistema funciona en Google Apps Script y el correo se envía con Gmail.</li>
+      <li><b>Wompi</b> (Colombia): procesa el pago.</li>
+      <li><b>GitHub</b> (Estados Unidos): aloja esta página web.</li>
+    </ul>
+    <p><b>Tus derechos:</b> conocer, actualizar, rectificar y pedir que se suprima tu información, pedir prueba de esta autorización, revocarla y presentar quejas ante la Superintendencia de Industria y Comercio. Escríbenos al contacto de arriba; respondemos consultas en máximo 10 días hábiles y reclamos en máximo 15 días hábiles. Como no guardamos tus datos, en la mayoría de los casos no habrá nada que borrar.</p>
+    <p><b>Autorización:</b> al marcar la casilla antes de pagar, autorizas de forma previa, expresa e informada el tratamiento descrito aquí.</p>
+  </section>
+
+  <section>
+    <h2>4. Uso correcto</h2>
+    <p>Sube solo certificados que tengas derecho a consultar (son documentos públicos que cualquiera puede comprar). No uses el servicio para acosar o perjudicar a otras personas.</p>
+  </section>
+
+  <section>
+    <h2>5. Ley aplicable</h2>
+    <p>Estos términos se rigen por las leyes de la República de Colombia. Podemos actualizarlos; la versión vigente es siempre la publicada en esta página.</p>
+  </section>
+
+  <p><a class="btn lima" href="./#empezar">Revisar mi certificado</a></p>
+</main>
+<script src="js/config.js?v=1"></script>
+<script>
+  (function () {
+    var u = (window.OAF || {}).API_URL;
+    if (!u) return;
+    fetch(u + '?accion=info').then(function (r) { return r.json(); }).then(function (d) {
+      if (d && d.contacto) {
+        var a = document.createElement('a');
+        a.href = 'mailto:' + d.contacto; a.textContent = d.contacto;
+        var c = document.getElementById('contacto'); c.textContent = ''; c.appendChild(a);
+      }
+    }).catch(function () {});
+  })();
+</script>
+</body>
+</html>
