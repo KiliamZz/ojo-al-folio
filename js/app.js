@@ -198,8 +198,8 @@ async function elegirPdf(file) {
     await leerPdf(file);
     const todo = S.paginas.map((p) => p.texto).join('\n');
     if (!todo.trim()) S.nota = { tipo: 'ok', txt: `${S.paginas.length} página${S.paginas.length > 1 ? 's' : ''}. Es un PDF escaneado: lo leeremos como imagen, página por página.` };
-    else if (/CERTIFICADO DE TRADICI|MATR[IÍ]CULA INMOBILIARIA|FOLIO DE MATR/i.test(todo)) S.nota = { tipo: 'ok', txt: `Certificado de tradición detectado: ${S.paginas.length} página${S.paginas.length > 1 ? 's' : ''}. Las leeremos todas.` };
-    else S.nota = { tipo: 'ojo', txt: 'Este PDF no parece un certificado de tradición y libertad. Revisa que sea el archivo correcto antes de pagar.' };
+    else if (/CERTIFICADO DE TRADICI|MATR[IÍ]CULA INMOBILIARIA|FOLIO DE MATR/i.test(todo)) S.nota = { tipo: 'ok', txt: `Certificado de libertad detectado: ${S.paginas.length} página${S.paginas.length > 1 ? 's' : ''}. Las leeremos todas.` };
+    else S.nota = { tipo: 'ojo', txt: 'Este PDF no parece un certificado de libertad (certificado de tradición y libertad). Revisa que sea el archivo correcto antes de pagar.' };
   } catch (e) {
     S.paginas = [];
     S.paso = 'origen';
@@ -210,7 +210,7 @@ async function elegirPdf(file) {
 }
 
 // ---------------------------------------------------------------- Vistas del flujo
-const FASES = ['Pago confirmado', 'Enviando las páginas', 'Leyendo anotación por anotación', 'Armando tu informe'];
+const FASES = ['Pago confirmado', 'Enviando las páginas', 'Leyendo cada parte del certificado', 'Armando tu informe'];
 const DATOS_VIVOS = [
   'Siguiendo la cadena de dueños desde la primera anotación…',
   'Revisando si hay embargos o demandas vigentes…',
